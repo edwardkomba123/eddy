@@ -1,0 +1,60 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QUIZ WEBSITE</title>
+  <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
+  
+
+  <div class="container">
+   <div class="quiz-box" id="quizBox">
+    <div class="quiz-header">
+      <h2>EDDY BENZO QUIZ</h2>
+      <span class="progress" id="progress"></span>
+    </div>
+
+
+
+
+    <div class="question-section">
+      <h3 id="question"></h3>
+
+      <div class="answers" id="answers">
+        <!--Add answers by javascript-->
+
+      </div>
+    </div>
+
+
+
+    <div class="quiz-footer">
+      <button class="next-btn" id="nextBtn">Next Question</button>
+    </div>
+   </div>
+   
+
+   <div class="results-box" id="resultsBox">
+    <h2>Quiz Complete!</h2>
+    <div class="score-display">
+      <p class="score-text">
+        Your Score</p>
+        <p class="score-number">
+        </p>
+        <p class="score-percentage">
+        </p>
+        <div class="result-message" id="resultMessage"></div>
+     <div class="restart-btn" id="restartBtn">Restart Quiz</div>
+    </div>
+     
+    </div>
+   </div>
+  </div>
+
+
+
+  <script src="quiz.js"></script>
+ </body>
+ </html>
