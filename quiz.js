@@ -1,6 +1,6 @@
  const quizData = [
   {
-    question: 'what is the real name of EDDY BENZO?',
+    question: 'what is the real name of EDDY BENZO',
     answer:[ 'Edward Sahr Komba',
             'Ezabella Saidu',
             'Edward Komba',
